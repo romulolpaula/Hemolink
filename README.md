@@ -30,6 +30,13 @@ O projeto **Hemolink**, desenvolvido como projeto pessoal durante a faculdade, t
 - `DoadoresDAO.cs`, `HospitaisDAO.cs`, `AgendamentosDAO.cs`: Classes de acesso ao banco, implementando métodos CRUD e consultas.  
 - `Program.cs`: Arquivo principal para inicialização da aplicação.
 
+- ## Colaboradores
+
+Este projeto foi desenvolvido de forma colaborativa.  
+Agradecimentos especiais a:  
+
+- **Mariah Cesar** – colaboração no desenvolvimento e implementação das funcionalidades.
+
 ## Resultado Final
 
 | Interface do Hemolink |
